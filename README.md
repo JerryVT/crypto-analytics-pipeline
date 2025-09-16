@@ -45,13 +45,13 @@ flowchart LR
 
 ## 🔹 Setup & Run
 1. Clone the repo
-```mermaid
+```
 git clone https://github.com/JerryVT/crypto-etl-pipeline.git
 cd crypto-etl-pipeline
 ```
 
 2. Create .env
-```mermaid
+```
 
 COINGECKO_DEMO_API_KEY =<coingecko_demo_api_key>
 POSTGRES_USER=<username>
@@ -68,7 +68,7 @@ RAW_POSTGRESDB_TABLE_NAME=raw.crypto_prices
 ```
 
 3. Start Services
-```mermaid
+```
 
 docker-compose up --build
 
@@ -80,7 +80,7 @@ docker-compose up --build
 
 
 4. Initialize dbt (first time only)
-```mermaid
+```
 
 docker exec -it airflow bash
 cd /opt/airflow/dbt_project
