@@ -1,0 +1,62 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# --------------------
+# Airflow
+# --------------------
+logs/
+airflow.db
+unittests.cfg
+
+# --------------------
+# dbt
+# --------------------
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+manifest.json
+run_results.json
+
+# --------------------
+# Docker
+# --------------------
+*.pid
+*.log
+*.tar
+
+# --------------------
+# Data files
+# --------------------
+data/*.csv
+!data/.gitkeep   # keep the folder tracked even when empty
+
+# --------------------
+# Environment / Secrets
+# --------------------
+.env
+.env.local
+.env.docker
+.env.prod
+
+# --------------------
+# IDE / OS
+# --------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

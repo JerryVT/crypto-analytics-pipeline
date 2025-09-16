@@ -1,0 +1,48 @@
+version: 2
+
+models:
+  - name: stg_crypto_prices
+    description: "Staging model that standardizes raw crypto price data from CoinGecko"
+    columns:
+      - name: ts
+        description: "Timestamp of the price data"
+        tests:
+          - not_null
+      - name: coin
+        description: "The cryptocurrency coin identifier (e.g., bitcoin, ethereum)"
+        tests:
+          - not_null
+          - accepted_values:
+              values: ["bitcoin", "ethereum", "cardano", "solana"]
+      - name: price
+        description: "The price of the cryptocurrency in USD"
+        tests:
+          - not_null
+
+  - name: daily_summary
+    description: "Aggregated model that computes daily min, max, and avg price per coin"
+    columns:
+      - name: coin
+        description: "Cryptocurrency name"
+        tests:
+          - not_null
+
+      - name: day
+        description: "Day (truncated from timestamp)"
+        tests:
+          - not_null
+
+      - name: min_price
+        description: "Lowest price recorded that day"
+        tests:
+          - not_null
+
+      - name: max_price
+        description: "Highest price recorded that day"
+        tests:
+          - not_null
+
+      - name: avg_price
+        description: "Average price for the day"
+        tests:
+          - not_null

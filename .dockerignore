@@ -1,0 +1,37 @@
+# Ignore Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore venvs
+.venv/
+venv/
+ENV/
+
+# Ignore Airflow logs
+logs/
+
+# Ignore dbt build artifacts
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+manifest.json
+run_results.json
+
+# Ignore data files (keep volume-mounted instead)
+data/*.csv
+
+# Ignore environment & secrets
+.env
+.env.local
+.env.docker
+.env.prod
+
+# Ignore Git & IDE stuff
+.git/
+.gitignore
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
